@@ -13,14 +13,14 @@
 @font-face{font-family:"JetBrains Mono";src:url("fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2");font-weight:500;font-display:swap}
 
 :root{
-  --paper:#F5F3EE;
-  --paper-2:#ECE9E1;
-  --ink:#14171C;
-  --ink-2:#3B4149;
-  --muted:#6B717A;
-  --rule:#D6D2C8;
-  --accent:#1F4E8C;
-  --accent-soft:#E3EAF3;
+  --paper:#0A0B0D;
+  --paper-2:#131418;
+  --ink:#F2EFE8;
+  --ink-2:#B8BBC1;
+  --muted:#80848C;
+  --rule:#24262B;
+  --accent:#9DB8E0;
+  --accent-soft:rgba(157,184,224,.07);
   --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
   --sans:"Inter",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
@@ -36,21 +36,21 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
 a:focus-visible,.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 h1,h2,h3,p{margin:0}
 ol,ul{margin:0;padding:0;list-style:none}
-::selection{background:var(--accent);color:#fff}
+::selection{background:var(--accent);color:#0A0B0D}
 section{scroll-margin-top:84px}
 
 .label{font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
 
 /* Boutons */
 .btn{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:500;font-size:16px;padding:14px 24px;border-radius:2px;transition:background .2s}
-.btn:hover{background:var(--accent)}
+.btn:hover{background:var(--accent);color:#0A0B0D}
 .btn-small{padding:9px 16px;font-size:14.5px}
 .btn-large{font-size:clamp(16px,2vw,22px);padding:18px 28px;overflow-wrap:anywhere}
 .link{color:var(--ink);font-weight:500;text-decoration:none;border-bottom:1px solid var(--rule);padding-bottom:2px}
 .link:hover{color:var(--accent);border-color:var(--accent)}
 
 /* Navigation */
-.nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px var(--pad);background:rgba(245,243,238,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px var(--pad);background:rgba(10,11,13,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
 .mono-mark{display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--ink);font-family:var(--serif);font-weight:600;font-size:16px}
 .brand-name{font-family:var(--serif);font-weight:600;font-size:18px}
@@ -217,3 +217,29 @@ h3{font-family:var(--serif);font-weight:600;font-size:clamp(20px,1.8vw,24px);lin
   .offer,.offer+.offer{padding-left:0;border-left:0}
   .offer+.offer{border-top:1px solid var(--rule)}
 }
+
+/* ===== Version noire ===== */
+body{background:radial-gradient(1200px 700px at 78% 8%,rgba(60,80,120,.18),transparent 60%),var(--paper)}
+.btn{color:#0A0B0D}
+.hero{grid-template-columns:1fr 1fr;align-items:end;padding-bottom:0}
+.hero-text{padding-bottom:clamp(56px,7vw,100px)}
+.portrait{padding:0;align-self:stretch;display:flex;flex-direction:column;justify-content:flex-end}
+.portrait img{filter:none;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 28%,#000 80%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 22%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 28%,#000 80%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 22%);mask-composite:intersect}
+.schema{opacity:.35}
+.portrait figcaption{display:none}
+h1{font-size:clamp(50px,7vw,96px)}
+.figures dt{color:var(--ink)}
+.quote p{color:var(--ink)}
+.case strong{color:var(--ink)}
+.guide-box{background:var(--paper-2);border:1px solid var(--rule)}
+.guide-box h2{color:var(--ink)}
+.guide-box .label{color:var(--accent)}
+.guide-sub{color:var(--ink-2)}
+.btn-light{background:var(--ink);color:#0A0B0D}
+.btn-light:hover{background:var(--accent);color:#0A0B0D}
+.proof-badge{border-color:rgba(157,184,224,.5)}
+.mono-mark{border-color:var(--ink)}
+.timeline,.pillars,.figures,.steps,.cases,.gov-grid,.offers,.training{border-top-color:#5A5E66!important}
+@media (max-width:720px){.hero{padding-bottom:40px}.hero-text{padding-bottom:0}.portrait{max-width:420px}}
+a.proof-badge{display:inline-block;text-decoration:none}
+a.proof-badge:hover{background:rgba(157,184,224,.12)}
