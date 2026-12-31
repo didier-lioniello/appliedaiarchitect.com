@@ -126,7 +126,16 @@ a.card:hover{border-color:var(--sky)}
 .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;max-width:var(--max);margin:0 auto;padding:24px var(--pad);font-size:13px;color:var(--grey-2);border-top:1px solid var(--line)}
 .foot a{color:var(--grey-2);text-decoration:none}
 
+.etapes b{font-size:clamp(26px,2.2vw,32px);line-height:1.1;margin-bottom:10px}
+.etapes li{padding-top:22px;padding-right:24px}
+.etapes li+li{padding-left:24px}
+.etapes span{font-size:16px;line-height:1.6;color:#D3D4D8}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);column-gap:40px;margin-top:36px;list-style:none;padding:0}
+.svc li{padding:18px 0;border-top:1px solid var(--line)}
+.svc b{display:block;font-weight:600;font-size:16.5px;color:var(--sky);margin-bottom:4px}
+.svc span{font-size:15px;color:var(--grey)}
 @media (max-width:1020px){
+  .svc{grid-template-columns:repeat(2,1fr)}
   .nav-links a:not(.nav-book){display:none}
   .stage{flex-direction:column;align-items:stretch}.stage-bg{position:relative;width:100%;height:480px;opacity:1}
   .stage-bg::after{background:linear-gradient(0deg,var(--black) 0%,transparent 28%)}
@@ -137,6 +146,7 @@ a.card:hover{border-color:var(--sky)}
   .stats li:nth-child(n+3){margin-top:14px}
 }
 @media (max-width:640px){
+  .svc{grid-template-columns:1fr}.etapes li{padding-right:0}
   .logo{font-size:26px}
   .pill{font-size:12.5px;padding:6px 14px;text-align:center}
   .stage{min-height:0;display:block}
