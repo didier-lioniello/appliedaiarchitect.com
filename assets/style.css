@@ -35,7 +35,7 @@ a:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
 
 /* Scène */
 .stage{position:relative;min-height:min(86vh,820px);overflow:hidden;display:flex;align-items:center}
-.stage-bg{position:absolute;inset:0;background:var(--black) url("../images/scene-portrait.jpg?v=14") right bottom/auto min(100%,50vw) no-repeat}
+.stage-bg{position:absolute;inset:0;background:var(--black) url("../images/scene-portrait.jpg?v=15") right bottom/auto min(100%,50vw) no-repeat}
 .stage-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--black) 0%,var(--black) 38%,rgba(10,10,11,.5) 48%,transparent 58%)}
 .stage-in{position:relative;z-index:2;width:100%;max-width:var(--max);margin:0 auto;padding:clamp(48px,6vw,84px) var(--pad)}
 .stage-in>*{max-width:600px}
